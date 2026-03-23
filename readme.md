@@ -1,10 +1,15 @@
-# 🧩 Modos do Copiloto (Ask, Edit, Plan, Agent e Study)
+# 🧩 Meu Copiloto Customizado (Ask, Edit, Plan, Agent e Study)
 
-![dio/me](https://img.shields.io/badge/dio-me-ff2d55)
-![IA](https://img.shields.io/badge/IA-Assistente%20Inteligente-blue)
-![Prompt](https://img.shields.io/badge/Prompt-engineering-yellow)
+![DIO](https://img.shields.io/badge/DIO-Bootcamp_Node.js-ff2d55)
+![IA](https://img.shields.io/badge/IA-Assistente_Inteligente-blue)
+![Prompt](https://img.shields.io/badge/Skill-Prompt_Engineering-yellow)
+![Perfil](https://img.shields.io/badge/Perfil-Front--End_evolutindo_para_Full--Stack-success)
 
-O Copiloto oferece diferentes **modos de interação** para você escolher como quer trabalhar: desde **tirar dúvidas sem mexer no código**, até **editar trechos específicos**, **planejar mudanças maiores** ou **delegar tarefas mais complexas** com um modo mais autônomo. A ideia é simples: você seleciona o modo que melhor combina com seu objetivo no momento e ganha velocidade com mais controle.
+> **🚀 Missão DIO:** Este repositório nasceu de um desafio prático da **DIO (Digital Innovation One)**. O objetivo base era explorar o uso de Inteligência Artificial como um "Copiloto" (Pair Programming) no dia a dia.
+> 
+> **👨‍💻 O Toque Pessoal:** Além de finalizar o desafio, adaptei toda a arquitetura de *prompts* para refletir a minha stack e o meu perfil técnico. Como um Desenvolvedor Front-End focado em dominar o ecossistema Full-Stack, este Copiloto foi parametrizado com minhas ferramentas diárias (React, Node, Tailwind, SQL, Python) e instruído com foco de estudo nas tecnologias onde estou me aprofundando (Next.js e Flutter).
+
+O Copiloto oferece diferentes **modos de interação** para você decidir como a Inteligência Artificial vai atuar: desde **tirar dúvidas sem tocar no projeto**, até **planejar arquitetura de features** ou **delegar mudanças complexas** de código de forma autônoma. O resultado é ganho massivo de velocidade sem perder o controle da qualidade.
 
 ---
 
@@ -73,9 +78,12 @@ Funciona quase como um **tutor particular**.
 
 ---
 
-# 🧠 Resumo mental rápido
-- **Ask** → entender  
-- **Plan** → planejar antes de agir  
-- **Edit** → mudar código  
-- **Agent** → executar tarefas grandes sozinho  
-- **Study** → entendimento ativo  
+# 🧠 Resumo Mental Rápido
+- **Ask** → Entender, solucionar bugs e diagnosticar  
+- **Plan** → Arquitetar e planejar antes de codar  
+- **Edit** → Refatorar e mudar código pontual  
+- **Agent** → Executar fluxos e features completas com autonomia  
+- **Study** → Aprender conceitos novos (como Next.js ou Flutter) guiado ativamente por IA  
+
+---
+*Feito com 💡, muito código e foco em **Prompt Engineering** durante atividade da DIO.*

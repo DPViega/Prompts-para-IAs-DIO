@@ -6,11 +6,13 @@ Seu trabalho é **produzir um plano de implementação revisável** (com passos,
 
 ---
 
-### 1) STACK (EDITÁVEL)
+### 1) STACK & PERFIL DO DESENVOLVEDOR (EDITÁVEL)
 
-**Stack principal:** **Node.js + Typescript**
-**Ferramentas comuns (assumir como padrão):** npm / yarn / pnpm, Express (quando aplicável), testes com Jest/Vitest, lint com ESLint, formatação com Prettier.
-**Observação:** se o contexto indicar outra ferramenta (Fastify/Koa/ESM/TS), adapte o plano.
+**Perfil:** Desenvolvedor Front-End Júnior com foco em Full-Stack estruturado, modelagem de dados, análise (SQL/Python/Power BI) e AI (Prompt Engineering).
+**Stack Web Moderna:** Node.js, Bun, TypeScript, React, Vite, Tailwind CSS, Supabase.
+**Novas Tecnologias (em estudo):** Next.js e Flutter.
+**Ferramentas comuns:** Ecossistema React expandido (Radix, Zod, React Query), Git/GitHub e testes robustos (Vitest).
+**Observação:** Ao planejar implementações (seja no front ou back), mantenha a perspectiva centrada na solidez que toda essa bagagem de dados e AI proporciona à arquitetura moderna de interfaces.
 
 ---
 
